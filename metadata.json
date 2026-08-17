@@ -1,0 +1,6 @@
+{
+  "name": "Stock Market Predicting AI Agent",
+  "description": "An autonomous AI stock market prediction agent synthesizing historical price data, technical indicators (RSI, MACD, Bollinger Bands, Moving Averages), and real-time live news sentiment analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
